@@ -16,6 +16,18 @@
 .highlight{background:linear-gradient(90deg,#b18c4b,#246b9b);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:850}
 @keyframes railFloat{0%,100%{margin-top:0}50%{margin-top:-8px}}
 @media(max-width:760px){.social-rail{right:6px;gap:6px;padding:7px}.social-rail a{width:36px;height:36px;font-size:14px}.social-rail a::after{display:none}}
+
+.review-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px;align-items:start}
+.review-panel{background:#fff;border:1px solid #e5e9ef;border-radius:14px;padding:24px;box-shadow:0 8px 28px #16243a08}
+.review-form{display:grid;gap:13px}.review-form label{font-size:13px;font-weight:700;color:#344054}
+.review-form input,.review-form textarea,.review-form select{width:100%;margin-top:6px;padding:12px;border:1px solid #d0d5dd;border-radius:8px;font:inherit;background:#fff;color:#172033}
+.review-form textarea{min-height:110px;resize:vertical}.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:5px;margin-top:6px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}.stars label{font-size:30px;color:#cbd2dc;cursor:pointer;line-height:1}
+.stars label:hover,.stars label:hover~label,.stars input:checked~label{color:#d8a83e}
+.review-note{font-size:12px;color:#667085;background:#f5f7fa;padding:12px;border-radius:8px}
+.review-submit{border:0;cursor:pointer}.review-sample{border-left:3px solid #d8b875;padding:12px 15px;background:#f8f9fb;border-radius:0 8px 8px 0;margin:12px 0}
+@media(max-width:760px){.review-wrap{grid-template-columns:1fr}}
+
 footer{background:#0b1421;color:#aeb9c8;padding:25px 0;font-size:12px}
 @media(max-width:760px){.links{gap:10px}.links a{font-size:11px}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.service-list{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}.hero{padding:72px 0}section{padding:55px 0}}
 @media(max-width:460px){.links a:nth-child(2),.links a:nth-child(3){display:none}.gallery-grid{grid-template-columns:1fr}}
@@ -31,7 +43,7 @@ footer{background:#0b1421;color:#aeb9c8;padding:25px 0;font-size:12px}
 <a class="website" href="https://www.naharalmadinatyping.com" target="_blank" rel="noopener" aria-label="NAHAR website" data-label="NAHAR Website">↗</a>
 </aside>
 
-<header><div class="wrap"><nav><a class="brand" href="#home">MOHAMMAD <span>SUMON</span></a><div class="links"><a href="#about" data-en="About" data-bn="পরিচিতি">About</a><a href="#business" data-en="Businesses" data-bn="ব্যবসা">Businesses</a><a href="#gallery" data-en="Gallery" data-bn="গ্যালারি">Gallery</a><a href="#vision" data-en="Vision" data-bn="ভবিষ্যৎ">Vision</a><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a></div><button class="lang" id="langBtn">বাংলা</button></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="#home">MOHAMMAD <span>SUMON</span></a><div class="links"><a href="#about" data-en="About" data-bn="পরিচিতি">About</a><a href="#business" data-en="Businesses" data-bn="ব্যবসা">Businesses</a><a href="#gallery" data-en="Gallery" data-bn="গ্যালারি">Gallery</a><a href="#vision" data-en="Vision" data-bn="ভবিষ্যৎ">Vision</a><a href="#reviews" data-en="Reviews" data-bn="রিভিউ">Reviews</a><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a></div><button class="lang" id="langBtn">বাংলা</button></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap"><div class="eyebrow" data-en="Entrepreneur • Business Owner • Dubai, UAE" data-bn="উদ্যোক্তা • ব্যবসায়ী • দুবাই, সংযুক্ত আরব আমিরাত">Entrepreneur • Business Owner • Dubai, UAE</div><h1 data-en="Building my vision.<br><em>Creating my future.</em>" data-bn="আমার স্বপ্ন গড়ি।<br><em>ভবিষ্যৎ তৈরি করি।</em>">Building my vision.<br><em>Creating my future.</em></h1><p class="lead" data-en="Welcome to my personal website. Explore my business journey, services, travel memories and future ambitions." data-bn="আমার ব্যক্তিগত ওয়েবসাইটে স্বাগতম। আমার ব্যবসায়িক পথচলা, সেবা, ভ্রমণের স্মৃতি এবং ভবিষ্যৎ পরিকল্পনা সম্পর্কে জানুন।">Welcome to my personal website. Explore my business journey, services, travel memories and future ambitions.</p><div class="actions"><a class="btn primary" href="#business" data-en="Explore my businesses" data-bn="আমার ব্যবসাগুলো দেখুন">Explore my businesses</a><a class="btn outline" href="#gallery" data-en="Travel gallery" data-bn="ভ্রমণ গ্যালারি">Travel gallery</a></div></div></section>
 <section id="about"><div class="wrap about-grid"><div><div class="section-tag" data-en="A little about me" data-bn="আমার পরিচিতি">A little about me</div><h2 class="highlight">MOHAMMAD SUMON</h2><p class="intro" data-en="I am an entrepreneur and business owner based in Dubai, United Arab Emirates. I am involved in document clearing and technical services, and I am working toward expanding into new business opportunities in Bangladesh and international trade." data-bn="আমি সংযুক্ত আরব আমিরাতের দুবাইভিত্তিক একজন উদ্যোক্তা ও ব্যবসায়ী। বর্তমানে ডকুমেন্ট ক্লিয়ারিং এবং টেকনিক্যাল সার্ভিসেস খাতে কাজ করছি। পাশাপাশি বাংলাদেশে নতুন ব্যবসা এবং আন্তর্জাতিক বাণিজ্যে সম্প্রসারণের পরিকল্পনা করছি।">I am an entrepreneur and business owner based in Dubai, United Arab Emirates. I am involved in document clearing and technical services, and I am working toward expanding into new business opportunities in Bangladesh and international trade.</p></div><div class="quote"><strong data-en="“Think globally. Build responsibly. Grow with purpose.”" data-bn="“বিশ্বব্যাপী চিন্তা, দায়িত্বশীল উদ্যোগ, লক্ষ্য নিয়ে এগিয়ে চলা।”">“Think globally. Build responsibly. Grow with purpose.”</strong><p class="small" style="color:#c7d0dc" data-en="My business philosophy" data-bn="আমার ব্যবসায়িক দর্শন">My business philosophy</p></div></div></section>
@@ -67,6 +79,55 @@ footer{background:#0b1421;color:#aeb9c8;padding:25px 0;font-size:12px}
 <section id="gallery"><div class="wrap"><div class="section-tag" data-en="Travel memories" data-bn="ভ্রমণের স্মৃতি">Travel memories</div><h2 data-en="My travel gallery" data-bn="আমার ভ্রমণ গ্যালারি">My travel gallery</h2><p class="intro" data-en="A country-by-country collection of my travel memories. These albums are ready for your own photos." data-bn="দেশ অনুযায়ী আমার ভ্রমণের স্মৃতি সাজানোর জায়গা। এখানে আপনার নিজের তোলা ছবি যোগ করা হবে।">A country-by-country collection of my travel memories. These albums are ready for your own photos.</p><div class="gallery-grid">
 <div class="album"><strong>🇹🇭 Thailand</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇬🇪 Georgia</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇦🇿 Azerbaijan</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇪🇬 Egypt</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇺🇿 Uzbekistan</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇸🇦 Saudi Arabia</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇶🇦 Qatar</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇴🇲 Oman</strong><span data-en="Visited • Photos to be added" data-bn="ভ্রমণ করেছি • ছবি পরে যোগ হবে">Visited • Photos to be added</span></div><div class="album"><strong>🇧🇩 Bangladesh</strong><span data-en="Home country • Photos to be added" data-bn="নিজ দেশ • ছবি পরে যোগ হবে">Home country • Photos to be added</span></div><div class="album current"><strong>🇦🇪 Dubai, UAE</strong><span data-en="Current base • Photos to be added" data-bn="বর্তমান অবস্থান • ছবি পরে যোগ হবে">Current base • Photos to be added</span></div></div><p class="gallery-note" data-en="Note: No sample travel photos are used. Your real travel photos can be uploaded to each country album when you are ready." data-bn="নোট: এখানে কোনো নমুনা ভ্রমণের ছবি ব্যবহার করা হয়নি। আপনি প্রস্তুত হলে প্রতিটি দেশের অ্যালবামে নিজের আসল ছবি আপলোড করা যাবে।">Note: No sample travel photos are used. Your real travel photos can be uploaded to each country album when you are ready.</p></div></section>
 <section class="vision" id="vision"><div class="wrap"><div class="section-tag" data-en="Looking ahead" data-bn="আগামীর লক্ষ্য">Looking ahead</div><h2 data-en="A vision for growth" data-bn="বিস্তারের স্বপ্ন">A vision for growth</h2><p data-en="My goal is to build trusted business relationships, explore opportunities across markets, and grow sustainable ventures connecting the UAE, Bangladesh and international suppliers. I hope to discover and visit many more countries in the future." data-bn="আমার লক্ষ্য হলো আস্থাভিত্তিক ব্যবসায়িক সম্পর্ক গড়ে তোলা, বিভিন্ন বাজারে নতুন সম্ভাবনা খুঁজে বের করা এবং UAE, বাংলাদেশ ও আন্তর্জাতিক সরবরাহকারীদের মধ্যে ব্যবসায়িক সংযোগ তৈরি করা। ভবিষ্যতে আরও অনেক দেশ ঘুরে দেখার ইচ্ছা রয়েছে।">My goal is to build trusted business relationships, explore opportunities across markets, and grow sustainable ventures connecting the UAE, Bangladesh and international suppliers. I hope to discover and visit many more countries in the future.</p></div></section>
+
+<section id="reviews">
+<div class="wrap">
+  <div class="section-tag" data-en="Client feedback" data-bn="ক্লায়েন্টদের মতামত">Client feedback</div>
+  <h2 data-en="Reviews & Ratings" data-bn="রিভিউ ও রেটিং">Reviews & Ratings</h2>
+  <p class="intro" data-en="Your feedback matters. Submit your experience and rating for review. Only approved reviews may be published on this website." data-bn="আপনার মতামত আমাদের কাছে গুরুত্বপূর্ণ। আপনার অভিজ্ঞতা ও রেটিং জমা দিন। অনুমোদিত রিভিউই শুধু এই ওয়েবসাইটে প্রকাশ করা হবে।">Your feedback matters. Submit your experience and rating for review. Only approved reviews may be published on this website.</p>
+  <div class="review-wrap">
+    <div class="review-panel">
+      <h3 data-en="Submit a review" data-bn="রিভিউ জমা দিন">Submit a review</h3>
+      <form class="review-form" action="https://formsubmit.co/naharalmadina2022@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Client Review — Approval Required">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thank you for your feedback. Your review has been received and is awaiting moderation. It will not be published unless approved.">
+        <label><span data-en="Your name" data-bn="আপনার নাম">Your name</span><input type="text" name="Client name" maxlength="80" required placeholder="Enter your name"></label>
+        <label><span data-en="Service / Business" data-bn="সেবা / ব্যবসা">Service / Business</span>
+          <select name="Business or service" required>
+            <option value="">Select a service</option>
+            <option>NAHAR AL MADINA — Documents Clearing</option>
+            <option>NAHAR ALBARAKA — Technical Services</option>
+            <option>Other / General Feedback</option>
+          </select>
+        </label>
+        <div><label data-en="Your rating" data-bn="আপনার রেটিং">Your rating</label>
+          <div class="stars" aria-label="Choose a rating">
+            <input id="rate5" type="radio" name="Rating" value="5 stars" required><label for="rate5" title="5 stars">★</label>
+            <input id="rate4" type="radio" name="Rating" value="4 stars"><label for="rate4" title="4 stars">★</label>
+            <input id="rate3" type="radio" name="Rating" value="3 stars"><label for="rate3" title="3 stars">★</label>
+            <input id="rate2" type="radio" name="Rating" value="2 stars"><label for="rate2" title="2 stars">★</label>
+            <input id="rate1" type="radio" name="Rating" value="1 star"><label for="rate1" title="1 star">★</label>
+          </div>
+        </div>
+        <label><span data-en="Your feedback" data-bn="আপনার মতামত">Your feedback</span><textarea name="Review" maxlength="1500" required placeholder="Share your experience..."></textarea></label>
+        <label><span data-en="Email (optional)" data-bn="ইমেইল (ঐচ্ছিক)">Email (optional)</span><input type="email" name="Email (optional)" placeholder="name@example.com"></label>
+        <button class="btn primary review-submit" type="submit" data-en="Submit for approval" data-bn="অনুমোদনের জন্য জমা দিন">Submit for approval</button>
+        <p class="review-note" data-en="Privacy & approval: Your review is sent to the website owner for moderation. It will not appear publicly unless it is approved. Please do not include confidential or sensitive information." data-bn="গোপনীয়তা ও অনুমোদন: আপনার রিভিউ ওয়েবসাইট পরিচালকের কাছে যাচাইয়ের জন্য পাঠানো হবে। অনুমোদন ছাড়া এটি প্রকাশিত হবে না। গোপনীয় বা সংবেদনশীল তথ্য লিখবেন না।">Privacy & approval: Your review is sent to the website owner for moderation. It will not appear publicly unless it is approved. Please do not include confidential or sensitive information.</p>
+      </form>
+    </div>
+    <div class="review-panel">
+      <h3 data-en="How reviews are published" data-bn="রিভিউ কীভাবে প্রকাশ হবে">How reviews are published</h3>
+      <div class="review-sample"><strong>1. Submit</strong><p class="small">Client sends a rating and feedback.</p></div>
+      <div class="review-sample"><strong>2. Owner review</strong><p class="small">You receive the submission by email and check it.</p></div>
+      <div class="review-sample"><strong>3. Approval</strong><p class="small">Only reviews you approve are added to the public website.</p></div>
+      <p class="review-note">No client reviews are displayed here by default. Add genuine, approved reviews only. Never publish private contact details without permission.</p>
+    </div>
+  </div>
+</div>
+</section>
+
 <section id="contact"><div class="wrap"><div class="section-tag" data-en="Get in touch" data-bn="যোগাযোগ করুন">Get in touch</div><h2 data-en="Let's connect" data-bn="যোগাযোগ রাখুন">Let's connect</h2><div class="contact-box"><div><strong data-en="Business enquiries & professional connections" data-bn="ব্যবসায়িক যোগাযোগ ও পেশাগত বিষয়ে">Business enquiries & professional connections</strong><p class="small" data-en="Feel free to contact me." data-bn="প্রয়োজনে যোগাযোগ করুন।">Feel free to contact me.</p></div><span class="small">UAE WhatsApp: <a href="https://wa.me/971502658566" target="_blank" rel="noopener">+971 50 265 8566</a><br>Bangladesh WhatsApp: <a href="https://wa.me/8801817786423" target="_blank" rel="noopener">+880 1817 786423</a><br>Email: <a href="mailto:naharalmadina2022@gmail.com">naharalmadina2022@gmail.com</a></span></div></div>
 <div class="location-panel" style="margin-top:28px;padding:24px;border:1px solid #dce2eb;border-radius:18px;background:#fff">
   <div class="section-tag" data-en="Location" data-bn="অবস্থান">Location</div>
